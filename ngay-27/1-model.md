@@ -4,28 +4,24 @@ Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực t
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Khách cá nhân tự trả gói 99.000đ mỗi tháng.
+- Ai dùng: Chính người đó, tự cài app để ghi biên bản các cuộc họp của mình; ngoài ra có người dùng gói miễn phí (3 cuộc họp mỗi tháng).
+- Chạm người dùng cuối: Không có trung gian. Người dùng cài app trực tiếp nên Keeply thấy được hành vi và nói chuyện thẳng với họ trong app.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2C
+- Câu chốt: Keeply là B2C vì tiền đến từ từng cá nhân tự trả gói tháng, người trả tiền cũng là người dùng, và Keeply chạm họ trực tiếp qua app mà không qua doanh nghiệp hay đối tác nào.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
-Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của deck Day 27 (trên LMS), đúng bộ của loại bạn vừa chốt. Thêm dòng nếu cần. Cột "Trạng thái" chỉ dùng một trong ba cụm:
-
-- `Đo được hôm nay`: cột 3 ghi số nằm ở đâu (bảng nào, báo cáo nào, Khối 1 hay Khối 2);
-- `Chưa đo được, làm được trong 2 tuần`: cột 3 ghi cần gì;
-- `Chưa biết cách đo`: cột 3 ghi vì sao. Ô này ghi thật, không giấu.
+Mình lấy bộ chỉ số từ slide "Bộ chỉ số B2C" (deck Day 27, slide 31).
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Sau 30 ngày, tỷ lệ người ở lại đã ngừng rơi chưa | Đo được hôm nay | Bảng đường giữ chân theo tuần từng đợt (Khối 2 của đề) |
+| % người mới làm được một việc có ích ngay ngày đầu | Đo được hôm nay | Sự kiện "ghi xong biên bản" ngày đầu (Khối 2 của đề) |
+| Tiền AI của nhóm dùng nặng chia doanh thu mỗi người | Đo được hôm nay | Khối 1: chi phí AI của 10% nặng nhất 85.000đ, giá 99.000đ |
+| % người dùng thử chuyển sang trả tiền | Đo được hôm nay | Cổng thanh toán đối chiếu danh sách đăng ký (Khối 2 của đề) |
+| Sau 12 tháng còn bao nhiêu người trả tiền | Chưa biết cách đo | Chưa đợt trả tiền nào đủ 12 tháng, và mình chưa có cách suy ra đáng tin từ vài tuần đầu |
+| LTV / CAC và thời gian hoàn vốn | Chưa đo được, làm được trong 2 tuần | CAC có ở Khối 1; hoàn vốn tính được từ số tháng; LTV cần churn người trả tiền lấy từ cổng thanh toán |
