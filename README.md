@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Lê Quân Bảo
+- Mã học viên: 2A202603888
+- Lớp: L3B - Track 1
+- Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |
 |---|---|
@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 (giữ lại mỗi tuần sau tuần 4) của đợt mới nhất, đợt sau chiến dịch quảng cáo lớn, là 0,806, dưới ngưỡng 0,980 nên ĐỎ, trong khi hai đợt trước ở 0,985-0,986.
+- Luật chạy đầu tiên: Luật 2, vì chi phí AI người dùng miễn phí là 36.885đ mỗi người trả tiền, vượt 36.000đ, nên cắt gói miễn phí từ 3 xuống 2 cuộc họp.
+- Tôi sẽ KHÔNG: chạy quảng cáo kéo người dùng miễn phí và không tăng giá gói 99.000đ.
